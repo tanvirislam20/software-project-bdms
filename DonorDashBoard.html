@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DashBoard</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <header style="background-color: #b71c1c; width: 100%;">
+        <nav class="container-fluid container-sm d-flex justify-content-between align-items-center py-2">
+        <div  class="d-flex justify-content-between gap-3">
+        <img src="Assets/user-solid-full.svg" class="rounded-circle" alt="Cinque Terre" width="50" height="50"> 
+        <p class="h3 text-center mt-2"><b>Tanvir Islam</b></p>
+        </div>
+        <div>
+            <div class="d-flex justify-content-between gap-3">
+            <img src="Assets/bell-solid-full.svg" class="rounded-circle" alt="Cinque Terre" width="50" height="50" style="cursor:pointer"> 
+            <button class="btn btn-danger p-2 px-4" onclick="logout()"><b>Logout</b>
+            </button>
+            </div>
+        </div></nav>
+    </header>
+    <main><div><p class="mb-3 text-danger h3 container mt-4"><b>Status</b></p>
+        <div class="container my-4">
+            <div class="row g-3">
+              <div class="col-md-3">
+                <div class="card text-center border">
+                  <div class="card-body">
+                    <h5 class="card-title mt-2">Total Donations</h5>
+                    <p class="card-text text-danger h3">7</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="card text-center border">
+                  <div class="card-body"><h5 class="card-title mt-2">Last Donation</h5>
+                    <p class="card-text h3">12 Jul 2025</p></div></div></div><div class="col-md-3">
+                <div class="card text-center border">
+                  <div class="card-body"><h5 class="card-title mt-2">Next Eligible</h5><p class="card-text h3">12 Oct 2025</p></div></div></div>
+              <div class="col-md-3">
+                <div class="card text-center border">
+                  <div class="card-body"><h5 class="card-title mt-2">Blood Type</h5><p class="card-text text-danger h3">O+</p></div>
+                </div></div></div></div>          </div>
+
+
+
+          <div class="container my-5">
+            <p class="mb-3 text-danger h3"><b>Donation History</b></p>
+            <div >
+              <table class="w-100 ">
+                <thead>
+                  <tr class="border" style="height:8vh">
+                   
+                    <th class="ps-5">Date</th>
+                    <th>Location</th>
+                    <th>Blood Type</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="border" style="height:8vh">
+                    
+                    <td class="ps-5">12 Jul 2025</td>
+                    <td>Dhaka Medical College</td>
+                    <td>O+</td>
+                    <td><div>Completed</div></td>
+                  </tr>
+                  <tr class="border"  style="height:8vh">
+                    
+                    <td class="ps-5">10 Apr 2025</td>
+                    <td>Green Clinic</td>
+                    <td>O+</td>
+                    <td><div>Completed</div></td>
+                  </tr>
+                  <tr class="border"  style="height:8vh">
+                    
+                    <td class="ps-5">15 Jan 2025</td>
+                    <td>Red Cross Camp</td>
+                    <td>O+</td>
+                    <td><div>Pending</div></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+
+
+
+          <div class="container my-4">
+            <h4 class="fw-bold mb-3 text-danger">
+              <i class=""></i> Upcoming Appointments
+            </h4>
+          
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="card shadow-sm border-0">
+                  <div class="card-body">
+                    <h5 class="card-title text-danger fw-bold d-flex justify-content-between"><p class="m-0 p-0">15 Aug 2025 </p> <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button></h5>
+                    <p class="card-text mb-1">
+                      <i class=" text-primary"></i> Dhaka Medical College
+                    </p>
+                    <p class="card-text">
+                      <i class=" text-warning"></i> 10:00 AM
+                    </p>
+                    <div class="d-flex justify-content-between">
+                      
+                     <button class="btn btn-outline-primary btn-sm">
+                         Accept
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          
+              <div class="col-md-4">
+                <div class="card shadow-sm border-0">
+                  <div class="card-body">
+                    <h5 class="card-title text-danger fw-bold d-flex justify-content-between"><p class="m-0 p-0">01 Sep 2025 </p> <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button></h5>
+                    <p class="card-text mb-1">
+                      <i class="text-primary"></i> Green Clinic
+                    </p>
+                    <p class="card-text">
+                      <i class="text-warning"></i> 2:30 PM
+                    </p>
+                    <div class="d-flex justify-content-between">
+                      
+                     <button class="btn btn-outline-primary btn-sm">
+                         Accept
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+               <div class="col-md-4">
+                <div class="card shadow-sm border-0">
+                  <div class="card-body">
+                    <h5 class="card-title text-danger fw-bold d-flex justify-content-between"><p class="m-0 p-0">02 Sep 2025 </p> <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button></h5>
+                    <p class="card-text mb-1">
+                       Green Clinic
+                    </p>
+                    <p class="card-text">
+                     2:30 PM
+                    </p>
+                    <div class="d-flex justify-content-between">
+                      
+                      <button class="btn btn-outline-primary btn-sm">
+                         Accept
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          
+              <div class="col-md-4">
+                <div class="card shadow-sm border-0">
+                  <div class="card-body">
+                    <h5 class="card-title text-danger fw-bold d-flex justify-content-between"><p class="m-0 p-0">12 Sep 2025 </p><button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button></h5>
+                    <p class="card-text mb-1">
+                       Red Cross Camp
+                    </p>
+                    <p class="card-text">
+                      9:00 AM
+                    </p>
+                    <div class="d-flex justify-content-between">
+                     
+                      <button class="btn btn-outline-primary btn-sm">
+                         Accept
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          
+            </div>
+          </div>
+
+          
+    </main>
+    <script>
+        function logout(){
+            window.location.href="loginPage.html"
+        }
+    </script>
+</body>
+</html>

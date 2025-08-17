@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register Page</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      height: 5vh;
+    }
+
+    main {
+      flex: 1;
+      overflow-y: auto;
+      padding-bottom: 120px; /
+    }
+
+    h1, h3 {
+      color: #b71c1c;
+    }
+
+    input.form-control {
+      border-radius: 12px;
+      border: 1px solid #b71c1c;
+      padding: 8px;
+    }
+
+    button.btn-danger {
+      border-radius: 30px;
+      padding: 10px 0;
+      font-size: 1.1rem;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    button.btn-danger:hover {
+      background-color: #a0001a;
+    }
+
+    #Donor, #Institution {
+      background-color: #fff0f0;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    #Donor:hover, #Institution:hover {
+      background-color: #ffd6d6;
+    }
+
+    footer {
+      background-color: #dc3545;
+      color: white;
+      padding: 25px 0;
+      width: 100%;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media(max-width:576px){
+      #Donor, #Institution {
+        width: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="container-sm container-fluid d-flex justify-content-end align-items-center">
+    <button id="backHome" class="btn-close mt-2"></button>
+  </header>
+
+  <main class="px-3 container-sm container-fluid">
+    <div style="height: 14%;" class=" d-flex flex-column justify-content-between align-items-center">
+      <p class="h1"><b>Please Register</b></p>
+      <div class="d-flex w-100 h-50">
+        <div class="w-50 d-flex justify-content-center align-items-end ">
+          <div id="Donor" style="height: 100%; cursor: pointer; width:140px; position: relative; " class="justify-content-center d-flex align-items-center" >
+            <p class="h3">Donor</p>
+          </div>
+        </div>
+        <div class="w-50 d-flex justify-content-center align-items-end ">
+          <div id="Institution" style="height: 100%; cursor: pointer; width:140px; position: relative; " class="justify-content-center d-flex align-items-center">
+            <p class="h3">Collector</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="donorInformation" style="display:block;">
+      <div class="py-2 mx-3">
+        <label class="form-label">Name</label>
+        <input type="text" id="donorName" class="form-control" placeholder="Tanvir" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">Age</label>
+        <input type="number" id="donorAge" class="form-control" placeholder="18+" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">E-mail</label>
+        <input type="email" id="donorEmail" class="form-control" placeholder="ta****@gmail.com" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">Phone Number</label>
+        <input type="number" id="donorPhone" class="form-control" placeholder="01688******" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">Location</label>
+        <input type="text" id="donorLocation" class="form-control" placeholder="Dhaka" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">Blood Group</label>
+        <input type="text" id="donorBloodGroup" class="form-control" placeholder="A+" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">Password</label>
+        <input type="password" id="donorPassword" class="form-control" placeholder="1234...." required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">Confirm Password</label>
+        <input type="password" id="donorConfirmPassword" class="form-control" placeholder="1234...." required>
+      </div>
+      <div class="py-2 mx-3">
+        <button id="SUTC" class="btn btn-danger w-100"><b>Submit Your Test Certificates</b></button>
+      </div>
+    </div>
+
+    <div id="InstitutionInformation" style="display:none;">
+      <div class="py-2 mx-3">
+        <label class="form-label">Institution Name</label>
+        <input type="text" class="form-control" placeholder="Ibn Sina" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">E-mail</label>
+        <input type="email" class="form-control" placeholder="abc@gmail.com" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">Phone Number</label>
+        <input type="number" class="form-control" placeholder="01688******" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">Location</label>
+        <input type="text" class="form-control" placeholder="Dhaka" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">Institution Type</label>
+        <input type="text" class="form-control" placeholder="Hospital" required>
+      </div>
+      <div class="py-2 mx-3">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control" placeholder="1234...." required>
+      </div>
+      <div class="py-2 mx-3">
+        <button class="btn btn-danger w-100"><b>Register</b></button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container text-center text-md-start">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h5>About Us</h5>
+          <p>Connecting donors and hospitals to save lives. Every drop counts!</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="loginPage.html">Login</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Contact</h5>
+          <p>Email: support@blooddonation.com</p>
+          <p>Phone: +880 1234 567 890</p>
+        </div>
+      </div>
+      <hr style="border-color:white;">
+      <div class="text-center">&copy; 2025 Blood Donation & Management System. All Rights Reserved.</div>
+    </div>
+  </footer>
+  <script src="RegisterPage1.js">
+    
+
+  </script>
+
+
+
+</body>
+</html>

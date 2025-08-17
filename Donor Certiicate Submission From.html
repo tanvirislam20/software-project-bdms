@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit Donor Test Certificates</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  body { background: #f8f9fa; }
+  .container {
+    max-width: 900px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  }
+  h2 { text-align: center; margin-bottom: 25px; color: #dc3545; font-weight: bold; }
+  .form-control-file { margin-bottom: 15px; }
+  .btn-submit { background-color: #dc3545; color: #fff; font-weight: bold; }
+</style>
+</head>
+<body>
+<header class="d-flex justify-content-end align-items-center px-3">
+    <button onclick="backHome()" class="btn btn-close" id="btnclose"></button>
+  </header><div class="container">
+  <h2>Submit Your Test Certificates</h2>
+  <form action="submit_certificates.php" method="post" enctype="multipart/form-data">
+    
+    
+
+    <div class="mb-3">
+      <label class="form-label">Hemoglobin Test</label>
+      <input type="file" class="form-control-file" name="Hemoglobin-Test" accept=".pdf,.jpg,.png">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Blood Pressure Check</label>
+      <input type="file" class="form-control-file" name="Blood-Pressure-Check" accept=".pdf,.jpg,.png">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">HIV-Test</label>
+      <input type="file" class="form-control-file" name="HIV-Test" accept=".pdf,.jpg,.png">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Pulse rate check</label>
+      <input type="file" class="form-control-file" name="Pulse" accept=".pdf,.jpg,.png">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Cholestorol check</label>
+      <input type="file" class="form-control-file" name="Cholestorol" accept=".pdf,.jpg,.png">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Liver Function Test</label>
+      <input type="file" class="form-control-file" name="Liver" accept=".pdf,.jpg,.png">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Iron level test</label>
+      <input type="file" class="form-control-file" name="Iron" accept=".pdf,.jpg,.png">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Dope test</label>
+      <input type="file" class="form-control-file" name="dope" accept=".pdf,.jpg,.png">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Syphilis test</label>
+      <input type="file" class="form-control-file" name="Syphilis" accept=".pdf,.jpg,.png">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Hepatitis</label>
+      <input type="file" class="form-control-file" name="Hepatitis" accept=".pdf,.jpg,.png">
+    </div>
+
+    
+
+    <button type="submit" class="btn btn-submit w-100">Register</button>
+  </form>
+</div>
+
+<script>
+    document.getElementById("btnclose").addEventListener("click",function(){
+        window.location.href="RegisterPage.html";
+    })
+</script>
+</body>
+</html>
